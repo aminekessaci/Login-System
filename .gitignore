@@ -1,0 +1,12 @@
+# Configuration files
+.env
+config.php
+config/database.php
+# Dependencies
+/vendor/
+# Temporary files
+*.log
+# IDE
+.vscode/
+#Database
+config/database.php

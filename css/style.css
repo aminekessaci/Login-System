@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial,sans-serif;
+    background-color: #f1f0ff;
+    color: #25234a;
+}
+.login-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.login-box{
+    background-color: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgda(0, 0, 0, 0.08);
+}
+.login-box h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.subtitle{
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+.input-group{
+    margin-bottom: 20px;
+}
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.input-group input{
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14x;
+    outline: none;
+    transition: 0.3s;
+}
+.input-group input:focus {
+    border-color: #6c63ff;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.2);
+}
+.login-btn{
+    width: 100%;
+    padding: 14px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-btn:hover{
+    background-color: #5148e5;
+}
+.register-link{
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+}
+.register-link a{
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.register-link a:hover{
+    text-decoration: underline;
+}
+@media (max-width: 480px){
+    .login-box{
+        padding: 25px;
+    }
+    .login-box h1{
+        font-size: 23px;
+    }
+}
+/* Error Messages */
+
+.error-message {
+    background-color: #ffe5e5;
+    color: #c62828;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+/* Success Messages */
+
+.success-message {
+    background-color: #e2f8e9;
+    color: #237a3b;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+/* Password Wrapper */
+
+.password-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.password-wrapper input {
+    flex: 1;
+    min-width: 0;
+}
+
+#togglePassword {
+    padding: 0 12px;
+
+    border: none;
+
+    background-color: #eee;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+/* Logout Button */
+
+.logout-btn {
+    display: block;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    margin-top: 25px;
+}
